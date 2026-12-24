@@ -1,0 +1,3284 @@
+[
+  {
+    "index": "barbarian",
+    "name": "Варвар",
+    "proficiency_choices": [
+      {
+        "desc": "Оберіть дві з таких навичок: Поводження з тваринами, Атлетика, Залякування, Природа, Уважність та Виживання",
+        "choose": 2,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-animal-handling",
+                "name": "Skill: Animal Handling",
+                "url": "/api/2014/proficiencies/skill-animal-handling"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-athletics",
+                "name": "Skill: Athletics",
+                "url": "/api/2014/proficiencies/skill-athletics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-intimidation",
+                "name": "Skill: Intimidation",
+                "url": "/api/2014/proficiencies/skill-intimidation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-nature",
+                "name": "Skill: Nature",
+                "url": "/api/2014/proficiencies/skill-nature"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-perception",
+                "name": "Skill: Perception",
+                "url": "/api/2014/proficiencies/skill-perception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-survival",
+                "name": "Skill: Survival",
+                "url": "/api/2014/proficiencies/skill-survival"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(a) дворучна сокира або (b) будь-яка бойова зброя ближнього бою",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "greataxe",
+                "name": "Greataxe",
+                "url": "/api/2014/equipment/greataxe"
+              }
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "будь-яка бойова зброя ближнього бою",
+                "choose": 1,
+                "type": "equipment",
+                "from": {
+                  "option_set_type": "equipment_category",
+                  "equipment_category": {
+                    "index": "martial-melee-weapons",
+                    "name": "Martial Melee Weapons",
+                    "url": "/api/2014/equipment-categories/martial-melee-weapons"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) два топірці або (b) будь-яка проста зброя",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 2,
+              "of": {
+                "index": "handaxe",
+                "name": "Handaxe",
+                "url": "/api/2014/equipment/handaxe"
+              }
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "будь-яка проста зброя",
+                "choose": 1,
+                "type": "equipment",
+                "from": {
+                  "option_set_type": "equipment_category",
+                  "equipment_category": {
+                    "index": "simple-weapons",
+                    "name": "Simple Weapons",
+                    "url": "/api/2014/equipment-categories/simple-weapons"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "index": "bard",
+    "name": "Бард",
+    "proficiency_choices": [
+      {
+        "desc": "Оберіть будь-які три",
+        "choose": 3,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-acrobatics",
+                "name": "Skill: Acrobatics",
+                "url": "/api/2014/proficiencies/skill-acrobatics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-animal-handling",
+                "name": "Skill: Animal Handling",
+                "url": "/api/2014/proficiencies/skill-animal-handling"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-arcana",
+                "name": "Skill: Arcana",
+                "url": "/api/2014/proficiencies/skill-arcana"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-athletics",
+                "name": "Skill: Athletics",
+                "url": "/api/2014/proficiencies/skill-athletics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-deception",
+                "name": "Skill: Deception",
+                "url": "/api/2014/proficiencies/skill-deception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-history",
+                "name": "Skill: History",
+                "url": "/api/2014/proficiencies/skill-history"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2014/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-intimidation",
+                "name": "Skill: Intimidation",
+                "url": "/api/2014/proficiencies/skill-intimidation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-investigation",
+                "name": "Skill: Investigation",
+                "url": "/api/2014/proficiencies/skill-investigation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-medicine",
+                "name": "Skill: Medicine",
+                "url": "/api/2014/proficiencies/skill-medicine"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-nature",
+                "name": "Skill: Nature",
+                "url": "/api/2014/proficiencies/skill-nature"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-perception",
+                "name": "Skill: Perception",
+                "url": "/api/2014/proficiencies/skill-perception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-performance",
+                "name": "Skill: Performance",
+                "url": "/api/2014/proficiencies/skill-performance"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-persuasion",
+                "name": "Skill: Persuasion",
+                "url": "/api/2014/proficiencies/skill-persuasion"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-religion",
+                "name": "Skill: Religion",
+                "url": "/api/2014/proficiencies/skill-religion"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-sleight-of-hand",
+                "name": "Skill: Sleight of Hand",
+                "url": "/api/2014/proficiencies/skill-sleight-of-hand"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-stealth",
+                "name": "Skill: Stealth",
+                "url": "/api/2014/proficiencies/skill-stealth"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-survival",
+                "name": "Skill: Survival",
+                "url": "/api/2014/proficiencies/skill-survival"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "Три музичні інструменти на ваш вибір",
+        "choose": 3,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "bagpipes",
+                "name": "Bagpipes",
+                "url": "/api/2014/proficiencies/bagpipes"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "drum",
+                "name": "Drum",
+                "url": "/api/2014/proficiencies/drum"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "dulcimer",
+                "name": "Dulcimer",
+                "url": "/api/2014/proficiencies/dulcimer"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "flute",
+                "name": "Flute",
+                "url": "/api/2014/proficiencies/flute"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "lute",
+                "name": "Lute",
+                "url": "/api/2014/proficiencies/lute"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "lyre",
+                "name": "Lyre",
+                "url": "/api/2014/proficiencies/lyre"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "horn",
+                "name": "Horn",
+                "url": "/api/2014/proficiencies/horn"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "pan-flute",
+                "name": "Pan flute",
+                "url": "/api/2014/proficiencies/pan-flute"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "shawm",
+                "name": "Shawm",
+                "url": "/api/2014/proficiencies/shawm"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "viol",
+                "name": "Viol",
+                "url": "/api/2014/proficiencies/viol"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(a) рапіра, (b) довгий меч або (c) будь-яка проста зброя",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "rapier",
+                "name": "Rapier",
+                "url": "/api/2014/equipment/rapier"
+              }
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "longsword",
+                "name": "Longsword",
+                "url": "/api/2014/equipment/longsword"
+              }
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "будь-яка проста зброя",
+                "choose": 1,
+                "type": "equipment",
+                "from": {
+                  "option_set_type": "equipment_category",
+                  "equipment_category": {
+                    "index": "simple-weapons",
+                    "name": "Simple Weapons",
+                    "url": "/api/2014/equipment-categories/simple-weapons"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) комплект дипломата або (b) комплект артиста",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "diplomats-pack",
+                "name": "Diplomat's Pack",
+                "url": "/api/2014/equipment/diplomats-pack"
+              }
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "entertainers-pack",
+                "name": "Entertainer's Pack",
+                "url": "/api/2014/equipment/entertainers-pack"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) лютня або (b) будь-який інший музичний інструмент",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "lute",
+                "name": "Lute",
+                "url": "/api/2014/equipment/lute"
+              }
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "будь-який інший музичний інструмент",
+                "choose": 1,
+                "type": "equipment",
+                "from": {
+                  "option_set_type": "equipment_category",
+                  "equipment_category": {
+                    "index": "musical-instruments",
+                    "name": "Musical Instruments",
+                    "url": "/api/2014/equipment-categories/musical-instruments"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "multi_classing": {
+      "prerequisites": [
+        {
+          "ability_score": {
+            "index": "cha",
+            "name": "CHA",
+            "url": "/api/2014/ability-scores/cha"
+          },
+          "minimum_score": 13
+        }
+      ],
+      "proficiencies": [
+        {
+          "index": "light-armor",
+          "name": "Light Armor",
+          "url": "/api/2014/proficiencies/light-armor"
+        }
+      ],
+      "proficiency_choices": [
+        {
+          "desc": "навичка",
+          "choose": 1,
+          "type": "proficiencies",
+          "from": {
+            "option_set_type": "options_array",
+            "options": [
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-acrobatics",
+                  "name": "Skill: Acrobatics",
+                  "url": "/api/2014/proficiencies/skill-acrobatics"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-animal-handling",
+                  "name": "Skill: Animal Handling",
+                  "url": "/api/2014/proficiencies/skill-animal-handling"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-arcana",
+                  "name": "Skill: Arcana",
+                  "url": "/api/2014/proficiencies/skill-arcana"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-athletics",
+                  "name": "Skill: Athletics",
+                  "url": "/api/2014/proficiencies/skill-athletics"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-deception",
+                  "name": "Skill: Deception",
+                  "url": "/api/2014/proficiencies/skill-deception"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-history",
+                  "name": "Skill: History",
+                  "url": "/api/2014/proficiencies/skill-history"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-insight",
+                  "name": "Skill: Insight",
+                  "url": "/api/2014/proficiencies/skill-insight"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-intimidation",
+                  "name": "Skill: Intimidation",
+                  "url": "/api/2014/proficiencies/skill-intimidation"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-investigation",
+                  "name": "Skill: Investigation",
+                  "url": "/api/2014/proficiencies/skill-investigation"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-medicine",
+                  "name": "Skill: Medicine",
+                  "url": "/api/2014/proficiencies/skill-medicine"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-nature",
+                  "name": "Skill: Nature",
+                  "url": "/api/2014/proficiencies/skill-nature"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-perception",
+                  "name": "Skill: Perception",
+                  "url": "/api/2014/proficiencies/skill-perception"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-performance",
+                  "name": "Skill: Performance",
+                  "url": "/api/2014/proficiencies/skill-performance"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-persuasion",
+                  "name": "Skill: Persuasion",
+                  "url": "/api/2014/proficiencies/skill-persuasion"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-religion",
+                  "name": "Skill: Religion",
+                  "url": "/api/2014/proficiencies/skill-religion"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-sleight-of-hand",
+                  "name": "Skill: Sleight of Hand",
+                  "url": "/api/2014/proficiencies/skill-sleight-of-hand"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-stealth",
+                  "name": "Skill: Stealth",
+                  "url": "/api/2014/proficiencies/skill-stealth"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-survival",
+                  "name": "Skill: Survival",
+                  "url": "/api/2014/proficiencies/skill-survival"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "desc": "музичний інструмент",
+          "choose": 1,
+          "type": "proficiencies",
+          "from": {
+            "option_set_type": "options_array",
+            "options": [
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "bagpipes",
+                  "name": "Bagpipes",
+                  "url": "/api/2014/proficiencies/bagpipes"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "drum",
+                  "name": "Drum",
+                  "url": "/api/2014/proficiencies/drum"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "dulcimer",
+                  "name": "Dulcimer",
+                  "url": "/api/2014/proficiencies/dulcimer"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "flute",
+                  "name": "Flute",
+                  "url": "/api/2014/proficiencies/flute"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "lute",
+                  "name": "Lute",
+                  "url": "/api/2014/proficiencies/lute"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "lyre",
+                  "name": "Lyre",
+                  "url": "/api/2014/proficiencies/lyre"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "horn",
+                  "name": "Horn",
+                  "url": "/api/2014/proficiencies/horn"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "pan-flute",
+                  "name": "Pan flute",
+                  "url": "/api/2014/proficiencies/pan-flute"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "shawm",
+                  "name": "Shawm",
+                  "url": "/api/2014/proficiencies/shawm"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "viol",
+                  "name": "Viol",
+                  "url": "/api/2014/proficiencies/viol"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "spellcasting": {
+      "level": 1,
+      "spellcasting_ability": {
+        "index": "cha",
+        "name": "CHA",
+        "url": "/api/2014/ability-scores/cha"
+      },
+      "info": [
+        {
+          "name": "Замовляння",
+          "desc": [
+            "Ви знаєте два замовляння на ваш вибір зі списку заклинань барда. На вищих рівнях ви вивчаєте додаткові замовляння барда на ваш вибір, як показано в стовпчику «Відомі замовляння» таблиці «Бард»."
+          ]
+        },
+        {
+          "name": "Слоти заклинань",
+          "desc": [
+            "Таблиця «Бард» показує, скільки у вас слотів заклинань для накладання заклинань 1-го рівня та вище. Щоб накласти одне з цих заклинань, ви мусите витратити слот, рівень якого не нижчий за рівень заклинання. Завершивши тривалий відпочинок, ви відновлюєте всі витрачені слоти заклинань.",
+            "Наприклад, якщо ви знаєте заклинання 1-го рівня «лікування ран» і маєте доступні слоти заклинань 1-го та 2-го рівнів, ви можете накласти «лікування ран», використавши будь-який із цих слотів."
+          ]
+        },
+        {
+          "name": "Відомі заклинання 1-го рівня та вище",
+          "desc": [
+            "Ви знаєте чотири заклинання 1-го рівня на ваш вибір зі списку заклинань барда.",
+            "Стовпчик «Відомі заклинання» таблиці «Бард» показує, коли ви вивчаєте нові заклинання барда на ваш вибір.",
+            "Кожне з цих заклинань мусить бути такого рівня, для якого у вас є слоти заклинань, як показано в таблиці. Наприклад, досягнувши 3-го рівня в цьому класі, ви можете вивчити одне нове заклинання 1-го або 2-го рівня.",
+            "Крім того, коли ви здобуваєте рівень у цьому класі, ви можете обрати одне з відомих вам заклинань барда й замінити його іншим заклинанням зі списку заклинань барда, яке теж мусить бути такого рівня, для якого у вас є слоти заклинань."
+          ]
+        },
+        {
+          "name": "Базова характеристика заклинань",
+          "desc": [
+            "Харизма – базова характеристика ваших заклинань барда. Ваша магія йде від серця й душі, які ви вкладаєте у виконання музики чи промову. Ви використовуєте Харизму щоразу, коли заклинання посилається на вашу базову характеристику заклинань. Крім того, ви використовуєте модифікатор Харизми, коли визначаєте КС рятівного кидка проти накладеного вами заклинання барда та коли робите ним кидок атаки.",
+            "КС ваших заклинань = 8 + ваш бонус майстерності + ваш модифікатор Харизми.",
+            "Модифікатор атаки заклинанням = ваш бонус майстерності + ваш модифікатор Харизми."
+          ]
+        },
+        {
+          "name": "Накладання ритуалів",
+          "desc": [
+            "Ви можете накласти будь-яке відоме вам заклинання барда як ритуал, якщо це заклинання має позначку «ритуал»."
+          ]
+        },
+        {
+          "name": "Осереддя заклинань",
+          "desc": [
+            "Ви можете використовувати музичний інструмент (див. «Спорядження») як осереддя заклинань для ваших заклинань барда."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "index": "cleric",
+    "name": "Клірик",
+    "proficiency_choices": [
+      {
+        "desc": "Оберіть дві з таких навичок: Історія, Проникливість, Медицина, Переконання та Релігія",
+        "choose": 2,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-history",
+                "name": "Skill: History",
+                "url": "/api/2014/proficiencies/skill-history"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2014/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-medicine",
+                "name": "Skill: Medicine",
+                "url": "/api/2014/proficiencies/skill-medicine"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-persuasion",
+                "name": "Skill: Persuasion",
+                "url": "/api/2014/proficiencies/skill-persuasion"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-religion",
+                "name": "Skill: Religion",
+                "url": "/api/2014/proficiencies/skill-religion"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(a) булава або (b) бойовий молот (якщо володієте ним)",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "mace",
+                "name": "Mace",
+                "url": "/api/2014/equipment/mace"
+              }
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "warhammer",
+                "name": "Warhammer",
+                "url": "/api/2014/equipment/warhammer"
+              },
+              "prerequisites": [
+                {
+                  "type": "proficiency",
+                  "proficiency": {
+                    "index": "warhammers",
+                    "name": "Warhammers",
+                    "url": "/api/2014/proficiencies/warhammers"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) лускатий обладунок, (b) шкіряний обладунок або (c) кольчуга (якщо володієте нею)",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "scale-mail",
+                "name": "Scale Mail",
+                "url": "/api/2014/equipment/scale-mail"
+              }
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "leather-armor",
+                "name": "Leather Armor",
+                "url": "/api/2014/equipment/leather-armor"
+              }
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "chain-mail",
+                "name": "Chain Mail",
+                "url": "/api/2014/equipment/chain-mail"
+              },
+              "prerequisites": [
+                {
+                  "type": "proficiency",
+                  "proficiency": {
+                    "index": "chain-mail",
+                    "name": "Chain Mail",
+                    "url": "/api/2014/proficiencies/chain-mail"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) легкий арбалет і 20 болтів або (b) будь-яка проста зброя",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "crossbow-light",
+                    "name": "Crossbow, light",
+                    "url": "/api/2014/equipment/crossbow-light"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 20,
+                  "of": {
+                    "index": "crossbow-bolt",
+                    "name": "Crossbow bolt",
+                    "url": "/api/2014/equipment/crossbow-bolt"
+                  }
+                }
+              ]
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "будь-яка проста зброя",
+                "choose": 1,
+                "type": "equipment",
+                "from": {
+                  "option_set_type": "equipment_category",
+                  "equipment_category": {
+                    "index": "simple-weapons",
+                    "name": "Simple Weapons",
+                    "url": "/api/2014/equipment-categories/simple-weapons"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) комплект священника або (b) комплект мандрівника",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "priests-pack",
+                "name": "Priest's Pack",
+                "url": "/api/2014/equipment/priests-pack"
+              }
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "explorers-pack",
+                "name": "Explorer's Pack",
+                "url": "/api/2014/equipment/explorers-pack"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "священний символ",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "equipment_category",
+          "equipment_category": {
+            "index": "holy-symbols",
+            "name": "Holy Symbols",
+            "url": "/api/2014/equipment-categories/holy-symbols"
+          }
+        }
+      }
+    ],
+    "spellcasting": {
+      "level": 1,
+      "spellcasting_ability": {
+        "index": "wis",
+        "name": "WIS",
+        "url": "/api/2014/ability-scores/wis"
+      },
+      "info": [
+        {
+          "name": "Замовляння",
+          "desc": [
+            "На 1-му рівні ви знаєте три замовляння на ваш вибір зі списку заклинань клірика. На вищих рівнях ви вивчаєте додаткові замовляння клірика на ваш вибір, як показано в стовпчику «Відомі замовляння» таблиці «Клірик»."
+          ]
+        },
+        {
+          "name": "Підготовка та накладання заклинань",
+          "desc": [
+            "Таблиця «Клірик» показує, скільки у вас слотів заклинань для накладання заклинань 1-го рівня та вище. Щоб накласти одне з цих заклинань, ви мусите витратити слот, рівень якого не нижчий за рівень заклинання. Завершивши тривалий відпочинок, ви відновлюєте всі витрачені слоти заклинань.",
+            "Ви готуєте перелік заклинань клірика, які зможете накладати, обираючи їх зі списку заклинань клірика. Для цього оберіть кількість заклинань клірика, що дорівнює вашому модифікатору Мудрості + ваш рівень клірика (щонайменше одне заклинання). Ці заклинання мусять бути такого рівня, для якого у вас є слоти заклинань.",
+            "Наприклад, якщо ви клірик 3-го рівня, у вас є чотири слоти заклинань 1-го рівня та два слоти 2-го рівня. Якщо ваша Мудрість 16, до переліку підготовлених заклинань може входити шість заклинань 1-го або 2-го рівня в будь-якому поєднанні. Якщо ви підготували заклинання 1-го рівня «лікування ран», ви можете накласти його, використавши слот 1-го або 2-го рівня. Накладання заклинання не вилучає його з переліку підготовлених.",
+            "Ви можете змінити перелік підготовлених заклинань, коли завершуєте тривалий відпочинок. Підготовка нового переліку заклинань клірика потребує часу на молитву та медитацію: щонайменше 1 хвилина на кожен рівень заклинання для кожного заклинання з вашого переліку."
+          ]
+        },
+        {
+          "name": "Базова характеристика заклинань",
+          "desc": [
+            "Мудрість – базова характеристика ваших заклинань клірика. Сила ваших заклинань походить від вашої відданості божеству. Ви використовуєте Мудрість щоразу, коли заклинання клірика посилається на вашу базову характеристику заклинань. Крім того, ви використовуєте модифікатор Мудрості, коли визначаєте КС рятівного кидка проти накладеного вами заклинання клірика та коли робите ним кидок атаки.",
+            "КС ваших заклинань = 8 + ваш бонус майстерності + ваш модифікатор Мудрості",
+            "Модифікатор атаки заклинанням = ваш бонус майстерності + ваш модифікатор Мудрості"
+          ]
+        },
+        {
+          "name": "Накладання ритуалів",
+          "desc": [
+            "Ви можете накласти заклинання клірика як ритуал, якщо це заклинання має позначку «ритуал» і ви його підготували."
+          ]
+        },
+        {
+          "name": "Осереддя заклинань",
+          "desc": [
+            "Ви можете використовувати священний символ (див. «Спорядження») як осереддя заклинань для ваших заклинань клірика."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "index": "druid",
+    "name": "Друїд",
+    "proficiency_choices": [
+      {
+        "desc": "Оберіть дві з таких навичок: Магія, Поводження з тваринами, Проникливість, Медицина, Природа, Уважність, Релігія та Виживання",
+        "choose": 2,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-arcana",
+                "name": "Skill: Arcana",
+                "url": "/api/2014/proficiencies/skill-arcana"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-animal-handling",
+                "name": "Skill: Animal Handling",
+                "url": "/api/2014/proficiencies/skill-animal-handling"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2014/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-medicine",
+                "name": "Skill: Medicine",
+                "url": "/api/2014/proficiencies/skill-medicine"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-nature",
+                "name": "Skill: Nature",
+                "url": "/api/2014/proficiencies/skill-nature"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-perception",
+                "name": "Skill: Perception",
+                "url": "/api/2014/proficiencies/skill-perception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-religion",
+                "name": "Skill: Religion",
+                "url": "/api/2014/proficiencies/skill-religion"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-survival",
+                "name": "Skill: Survival",
+                "url": "/api/2014/proficiencies/skill-survival"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(a) дерев'яний щит або (b) будь-яка проста зброя",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "shield",
+                "name": "Shield",
+                "url": "/api/2014/equipment/shield"
+              }
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "будь-яка проста зброя",
+                "choose": 1,
+                "type": "equipment",
+                "from": {
+                  "option_set_type": "equipment_category",
+                  "equipment_category": {
+                    "index": "simple-weapons",
+                    "name": "Simple Weapons",
+                    "url": "/api/2014/equipment-categories/simple-weapons"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) шабля або (b) будь-яка проста зброя ближнього бою",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "scimitar",
+                "name": "Scimitar",
+                "url": "/api/2014/equipment/scimitar"
+              }
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "будь-яка проста зброя ближнього бою",
+                "choose": 1,
+                "type": "equipment",
+                "from": {
+                  "option_set_type": "equipment_category",
+                  "equipment_category": {
+                    "index": "simple-melee-weapons",
+                    "name": "Simple Melee Weapons",
+                    "url": "/api/2014/equipment-categories/simple-melee-weapons"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "друїдичне осереддя",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "equipment_category",
+          "equipment_category": {
+            "index": "druidic-foci",
+            "name": "Druidic Foci",
+            "url": "/api/2014/equipment-categories/druidic-foci"
+          }
+        }
+      }
+    ],
+    "spellcasting": {
+      "level": 1,
+      "spellcasting_ability": {
+        "index": "wis",
+        "name": "WIS",
+        "url": "/api/2014/ability-scores/wis"
+      },
+      "info": [
+        {
+          "name": "Замовляння",
+          "desc": [
+            "На 1-му рівні ви знаєте два замовляння на ваш вибір зі списку заклинань друїда. На вищих рівнях ви вивчаєте додаткові замовляння друїда на ваш вибір, як показано в стовпчику «Відомі замовляння» таблиці «Друїд»."
+          ]
+        },
+        {
+          "name": "Підготовка та накладання заклинань",
+          "desc": [
+            "Таблиця «Друїд» показує, скільки у вас слотів заклинань для накладання заклинань 1-го рівня та вище. Щоб накласти одне з цих заклинань друїда, ви мусите витратити слот, рівень якого не нижчий за рівень заклинання. Завершивши тривалий відпочинок, ви відновлюєте всі витрачені слоти заклинань.",
+            "Ви готуєте перелік заклинань друїда, які зможете накладати, обираючи їх зі списку заклинань друїда. Для цього оберіть кількість заклинань друїда, що дорівнює вашому модифікатору Мудрості + ваш рівень друїда (щонайменше одне заклинання). Ці заклинання мусять бути такого рівня, для якого у вас є слоти заклинань.",
+            "Наприклад, якщо ви друїд 3-го рівня, у вас є чотири слоти заклинань 1-го рівня та два слоти 2-го рівня. Якщо ваша Мудрість 16, до переліку підготовлених заклинань може входити шість заклинань 1-го або 2-го рівня в будь-якому поєднанні. Якщо ви підготували заклинання 1-го рівня «лікування ран», ви можете накласти його, використавши слот 1-го або 2-го рівня. Накладання заклинання не вилучає його з переліку підготовлених.",
+            "Ви також можете змінити перелік підготовлених заклинань, коли завершуєте тривалий відпочинок. Підготовка нового переліку заклинань друїда потребує часу на молитву та медитацію: щонайменше 1 хвилина на кожен рівень заклинання для кожного заклинання з вашого переліку."
+          ]
+        },
+        {
+          "name": "Базова характеристика заклинань",
+          "desc": [
+            "Мудрість – базова характеристика ваших заклинань друїда, адже ваша магія живиться вашою відданістю природі та єднанням із нею. Ви використовуєте Мудрість щоразу, коли заклинання посилається на вашу базову характеристику заклинань. Крім того, ви використовуєте модифікатор Мудрості, коли визначаєте КС рятівного кидка проти накладеного вами заклинання друїда та коли робите ним кидок атаки.",
+            "КС ваших заклинань = 8 + ваш бонус майстерності + ваш модифікатор Мудрості.",
+            "Модифікатор атаки заклинанням = ваш бонус майстерності + ваш модифікатор Мудрості."
+          ]
+        },
+        {
+          "name": "Накладання ритуалів",
+          "desc": [
+            "Ви можете накласти заклинання друїда як ритуал, якщо це заклинання має позначку «ритуал» і ви його підготували."
+          ]
+        },
+        {
+          "name": "Осереддя заклинань",
+          "desc": [
+            "Ви можете використовувати друїдичне осереддя (див. розділ 5, «Спорядження») як осереддя заклинань для ваших заклинань друїда."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "index": "fighter",
+    "name": "Боєць",
+    "proficiency_choices": [
+      {
+        "desc": "Оберіть дві з таких навичок: Акробатика, Поводження з тваринами, Атлетика, Історія, Проникливість, Залякування, Уважність та Виживання",
+        "choose": 2,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-acrobatics",
+                "name": "Skill: Acrobatics",
+                "url": "/api/2014/proficiencies/skill-acrobatics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-animal-handling",
+                "name": "Skill: Animal Handling",
+                "url": "/api/2014/proficiencies/skill-animal-handling"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-athletics",
+                "name": "Skill: Athletics",
+                "url": "/api/2014/proficiencies/skill-athletics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-history",
+                "name": "Skill: History",
+                "url": "/api/2014/proficiencies/skill-history"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2014/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-intimidation",
+                "name": "Skill: Intimidation",
+                "url": "/api/2014/proficiencies/skill-intimidation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-perception",
+                "name": "Skill: Perception",
+                "url": "/api/2014/proficiencies/skill-perception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-survival",
+                "name": "Skill: Survival",
+                "url": "/api/2014/proficiencies/skill-survival"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(a) кольчуга або (b) шкіряний обладунок, довгий лук і 20 стріл",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "chain-mail",
+                "name": "Chain Mail",
+                "url": "/api/2014/equipment/chain-mail"
+              }
+            },
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "leather-armor",
+                    "name": "Leather Armor",
+                    "url": "/api/2014/equipment/leather-armor"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "longbow",
+                    "name": "Longbow",
+                    "url": "/api/2014/equipment/longbow"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 20,
+                  "of": {
+                    "index": "arrow",
+                    "name": "Arrow",
+                    "url": "/api/2014/equipment/arrow"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) бойова зброя та щит або (b) дві одиниці бойової зброї",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "choice",
+                  "choice": {
+                    "desc": "бойова зброя",
+                    "choose": 1,
+                    "type": "equipment",
+                    "from": {
+                      "option_set_type": "equipment_category",
+                      "equipment_category": {
+                        "index": "martial-weapons",
+                        "name": "Martial Weapons",
+                        "url": "/api/2014/equipment-categories/martial-weapons"
+                      }
+                    }
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "shield",
+                    "name": "Shield",
+                    "url": "/api/2014/equipment/shield"
+                  }
+                }
+              ]
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "дві одиниці бойової зброї",
+                "choose": 2,
+                "type": "equipment",
+                "from": {
+                  "option_set_type": "equipment_category",
+                  "equipment_category": {
+                    "index": "martial-weapons",
+                    "name": "Martial Weapons",
+                    "url": "/api/2014/equipment-categories/martial-weapons"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) легкий арбалет і 20 болтів або (b) два топірці",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "crossbow-light",
+                    "name": "Crossbow, light",
+                    "url": "/api/2014/equipment/crossbow-light"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 20,
+                  "of": {
+                    "index": "crossbow-bolt",
+                    "name": "Crossbow bolt",
+                    "url": "/api/2014/equipment/crossbow-bolt"
+                  }
+                }
+              ]
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 2,
+              "of": {
+                "index": "handaxe",
+                "name": "Handaxe",
+                "url": "/api/2014/equipment/handaxe"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) комплект дослідника підземель або (b) комплект мандрівника",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "dungeoneers-pack",
+                "name": "Dungeoneer's Pack",
+                "url": "/api/2014/equipment/dungeoneers-pack"
+              }
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "explorers-pack",
+                "name": "Explorer's Pack",
+                "url": "/api/2014/equipment/explorers-pack"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "index": "monk",
+    "name": "Монах",
+    "proficiency_choices": [
+      {
+        "desc": "Оберіть дві з таких навичок: Акробатика, Атлетика, Історія, Проникливість, Релігія та Непомітність",
+        "choose": 2,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-acrobatics",
+                "name": "Skill: Acrobatics",
+                "url": "/api/2014/proficiencies/skill-acrobatics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-athletics",
+                "name": "Skill: Athletics",
+                "url": "/api/2014/proficiencies/skill-athletics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-history",
+                "name": "Skill: History",
+                "url": "/api/2014/proficiencies/skill-history"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2014/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-religion",
+                "name": "Skill: Religion",
+                "url": "/api/2014/proficiencies/skill-religion"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-stealth",
+                "name": "Skill: Stealth",
+                "url": "/api/2014/proficiencies/skill-stealth"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "Оберіть один вид ремісничих інструментів або один музичний інструмент",
+        "type": "proficiencies",
+        "choose": 1,
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "ремісничі інструменти",
+                "type": "proficiencies",
+                "choose": 1,
+                "from": {
+                  "option_set_type": "options_array",
+                  "options": [
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "alchemists-supplies",
+                        "name": "Alchemist's Supplies",
+                        "url": "/api/2014/proficiencies/alchemists-supplies"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "brewers-supplies",
+                        "name": "Brewer's Supplies",
+                        "url": "/api/2014/proficiencies/brewers-supplies"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "calligraphers-supplies",
+                        "name": "Calligrapher's Supplies",
+                        "url": "/api/2014/proficiencies/calligraphers-supplies"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "carpenters-tools",
+                        "name": "Carpenter's Tools",
+                        "url": "/api/2014/proficiencies/carpenters-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "cartographers-tools",
+                        "name": "Cartographer's Tools",
+                        "url": "/api/2014/proficiencies/cartographers-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "cobblers-tools",
+                        "name": "Cobbler's Tools",
+                        "url": "/api/2014/proficiencies/cobblers-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "cooks-utensils",
+                        "name": "Cook's utensils",
+                        "url": "/api/2014/proficiencies/cooks-utensils"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "glassblowers-tools",
+                        "name": "Glassblower's Tools",
+                        "url": "/api/2014/proficiencies/glassblowers-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "jewelers-tools",
+                        "name": "Jeweler's Tools",
+                        "url": "/api/2014/proficiencies/jewelers-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "leatherworkers-tools",
+                        "name": "Leatherworker's Tools",
+                        "url": "/api/2014/proficiencies/leatherworkers-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "masons-tools",
+                        "name": "Mason's Tools",
+                        "url": "/api/2014/proficiencies/masons-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "painters-supplies",
+                        "name": "Painter's Supplies",
+                        "url": "/api/2014/proficiencies/painters-supplies"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "potters-tools",
+                        "name": "Potter's Tools",
+                        "url": "/api/2014/proficiencies/potters-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "smiths-tools",
+                        "name": "Smith's Tools",
+                        "url": "/api/2014/proficiencies/smiths-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "tinkers-tools",
+                        "name": "Tinker's Tools",
+                        "url": "/api/2014/proficiencies/tinkers-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "weavers-tools",
+                        "name": "Weaver's Tools",
+                        "url": "/api/2014/proficiencies/weavers-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "woodcarvers-tools",
+                        "name": "Woodcarver's Tools",
+                        "url": "/api/2014/proficiencies/woodcarvers-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "disguise-kit",
+                        "name": "Disguise Kit",
+                        "url": "/api/2014/proficiencies/disguise-kit"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "forgery-kit",
+                        "name": "Forgery Kit",
+                        "url": "/api/2014/proficiencies/forgery-kit"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "музичний інструмент",
+                "type": "proficiencies",
+                "choose": 1,
+                "from": {
+                  "option_set_type": "options_array",
+                  "options": [
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "bagpipes",
+                        "name": "Bagpipes",
+                        "url": "/api/2014/proficiencies/bagpipes"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "drum",
+                        "name": "Drum",
+                        "url": "/api/2014/proficiencies/drum"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "dulcimer",
+                        "name": "Dulcimer",
+                        "url": "/api/2014/proficiencies/dulcimer"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "flute",
+                        "name": "Flute",
+                        "url": "/api/2014/proficiencies/flute"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "lute",
+                        "name": "Lute",
+                        "url": "/api/2014/proficiencies/lute"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "lyre",
+                        "name": "Lyre",
+                        "url": "/api/2014/proficiencies/lyre"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "horn",
+                        "name": "Horn",
+                        "url": "/api/2014/proficiencies/horn"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "pan-flute",
+                        "name": "Pan flute",
+                        "url": "/api/2014/proficiencies/pan-flute"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "shawm",
+                        "name": "Shawm",
+                        "url": "/api/2014/proficiencies/shawm"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "viol",
+                        "name": "Viol",
+                        "url": "/api/2014/proficiencies/viol"
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(a) короткий меч або (b) будь-яка проста зброя",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "shortsword",
+                "name": "Shortsword",
+                "url": "/api/2014/equipment/shortsword"
+              }
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "будь-яка проста зброя",
+                "choose": 1,
+                "type": "equipment",
+                "from": {
+                  "option_set_type": "equipment_category",
+                  "equipment_category": {
+                    "index": "simple-weapons",
+                    "name": "Simple Weapons",
+                    "url": "/api/2014/equipment-categories/simple-weapons"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) комплект дослідника підземель або (b) комплект мандрівника",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "dungeoneers-pack",
+                "name": "Dungeoneer's Pack",
+                "url": "/api/2014/equipment/dungeoneers-pack"
+              }
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "explorers-pack",
+                "name": "Explorer's Pack",
+                "url": "/api/2014/equipment/explorers-pack"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "index": "paladin",
+    "name": "Паладин",
+    "proficiency_choices": [
+      {
+        "desc": "Оберіть дві з таких навичок: Атлетика, Проникливість, Залякування, Медицина, Переконання та Релігія",
+        "choose": 2,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-athletics",
+                "name": "Skill: Athletics",
+                "url": "/api/2014/proficiencies/skill-athletics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2014/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-intimidation",
+                "name": "Skill: Intimidation",
+                "url": "/api/2014/proficiencies/skill-intimidation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-medicine",
+                "name": "Skill: Medicine",
+                "url": "/api/2014/proficiencies/skill-medicine"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-persuasion",
+                "name": "Skill: Persuasion",
+                "url": "/api/2014/proficiencies/skill-persuasion"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-religion",
+                "name": "Skill: Religion",
+                "url": "/api/2014/proficiencies/skill-religion"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(a) бойова зброя та щит або (b) дві одиниці бойової зброї",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "choice",
+                  "choice": {
+                    "desc": "бойова зброя",
+                    "choose": 1,
+                    "type": "equipment",
+                    "from": {
+                      "option_set_type": "equipment_category",
+                      "equipment_category": {
+                        "name": "Martial Weapons",
+                        "index": "martial-weapons",
+                        "url": "/api/2014/equipment-categories/martial-weapons"
+                      }
+                    }
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "shield",
+                    "name": "Shield",
+                    "url": "/api/2014/equipment/shield"
+                  }
+                }
+              ]
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "дві одиниці бойової зброї",
+                "choose": 2,
+                "type": "equipment",
+                "from": {
+                  "option_set_type": "equipment_category",
+                  "equipment_category": {
+                    "index": "martial-weapons",
+                    "name": "Martial Weapons",
+                    "url": "/api/2014/equipment-categories/martial-weapons"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) п'ять метальних списів або (b) будь-яка проста зброя ближнього бою",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 5,
+              "of": {
+                "index": "javelin",
+                "name": "Javelin",
+                "url": "/api/2014/equipment/javelin"
+              }
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "будь-яка проста зброя",
+                "choose": 1,
+                "type": "equipment",
+                "from": {
+                  "option_set_type": "equipment_category",
+                  "equipment_category": {
+                    "index": "simple-weapons",
+                    "name": "Simple Weapons",
+                    "url": "/api/2014/equipment-categories/simple-weapons"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) комплект священника або (b) комплект мандрівника",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "priests-pack",
+                "name": "Priest's Pack",
+                "url": "/api/2014/equipment/priests-pack"
+              }
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "explorers-pack",
+                "name": "Explorer's Pack",
+                "url": "/api/2014/equipment/explorers-pack"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "священний символ",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "equipment_category",
+          "equipment_category": {
+            "index": "holy-symbols",
+            "name": "Holy Symbols",
+            "url": "/api/2014/equipment-categories/holy-symbols"
+          }
+        }
+      }
+    ],
+    "spellcasting": {
+      "level": 2,
+      "spellcasting_ability": {
+        "index": "cha",
+        "name": "CHA",
+        "url": "/api/2014/ability-scores/cha"
+      },
+      "info": [
+        {
+          "name": "Підготовка та накладання заклинань",
+          "desc": [
+            "Таблиця «Паладин» показує, скільки у вас слотів для накладання заклинань. Щоб накласти одне зі своїх заклинань паладина 1-го рівня або вище, ви мусите витратити слот, рівень якого не нижчий за рівень заклинання. Завершивши тривалий відпочинок, ви відновлюєте всі витрачені слоти заклинань.",
+            "Ви готуєте перелік заклинань паладина, які зможете накладати, обираючи їх зі списку заклинань паладина. Для цього оберіть кількість заклинань паладина, що дорівнює вашому модифікатору Харизми + половина вашого рівня паладина, округлена вниз (щонайменше одне заклинання). Ці заклинання мусять бути такого рівня, для якого у вас є слоти заклинань.",
+            "Наприклад, якщо ви паладин 5-го рівня, у вас є чотири слоти заклинань 1-го рівня та два слоти 2-го рівня. Якщо ваша Харизма 14, до переліку підготовлених заклинань може входити чотири заклинання 1-го або 2-го рівня в будь-якому поєднанні. Якщо ви підготували заклинання 1-го рівня «лікування ран», ви можете накласти його, використавши слот 1-го або 2-го рівня. Накладання заклинання не вилучає його з переліку підготовлених.",
+            "Ви можете змінити перелік підготовлених заклинань, коли завершуєте тривалий відпочинок. Підготовка нового переліку заклинань паладина потребує часу на молитву та медитацію: щонайменше 1 хвилина на кожен рівень заклинання для кожного заклинання з вашого переліку."
+          ]
+        },
+        {
+          "name": "Базова характеристика заклинань",
+          "desc": [
+            "Харизма – базова характеристика ваших заклинань паладина, адже їхня могутність походить від сили ваших переконань. Ви використовуєте Харизму щоразу, коли заклинання посилається на вашу базову характеристику заклинань. Крім того, ви використовуєте модифікатор Харизми, коли визначаєте КС рятівного кидка проти накладеного вами заклинання паладина та коли робите ним кидок атаки.",
+            "КС ваших заклинань = 8 + ваш бонус майстерності + ваш модифікатор Харизми.",
+            "Модифікатор атаки заклинанням = ваш бонус майстерності + ваш модифікатор Харизми."
+          ]
+        },
+        {
+          "name": "Осереддя заклинань",
+          "desc": [
+            "Ви можете використовувати священний символ як осереддя заклинань для ваших заклинань паладина."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "index": "ranger",
+    "name": "Рейнджер",
+    "proficiency_choices": [
+      {
+        "desc": "Оберіть три з таких навичок: Поводження з тваринами, Атлетика, Проникливість, Розслідування, Природа, Уважність, Непомітність та Виживання",
+        "choose": 3,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-animal-handling",
+                "name": "Skill: Animal Handling",
+                "url": "/api/2014/proficiencies/skill-animal-handling"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-athletics",
+                "name": "Skill: Athletics",
+                "url": "/api/2014/proficiencies/skill-athletics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2014/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-investigation",
+                "name": "Skill: Investigation",
+                "url": "/api/2014/proficiencies/skill-investigation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-nature",
+                "name": "Skill: Nature",
+                "url": "/api/2014/proficiencies/skill-nature"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-perception",
+                "name": "Skill: Perception",
+                "url": "/api/2014/proficiencies/skill-perception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-stealth",
+                "name": "Skill: Stealth",
+                "url": "/api/2014/proficiencies/skill-stealth"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-survival",
+                "name": "Skill: Survival",
+                "url": "/api/2014/proficiencies/skill-survival"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(a) лускатий обладунок або (b) шкіряний обладунок",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "scale-mail",
+                "name": "Scale Mail",
+                "url": "/api/2014/equipment/scale-mail"
+              }
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "leather-armor",
+                "name": "Leather Armor",
+                "url": "/api/2014/equipment/leather-armor"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) два короткі мечі або (b) дві одиниці простої зброї ближнього бою",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 2,
+              "of": {
+                "index": "shortsword",
+                "name": "Shortsword",
+                "url": "/api/2014/equipment/shortsword"
+              }
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "дві одиниці простої зброї ближнього бою",
+                "choose": 2,
+                "type": "equipment",
+                "from": {
+                  "option_set_type": "equipment_category",
+                  "equipment_category": {
+                    "index": "simple-melee-weapons",
+                    "name": "Simple Melee Weapons",
+                    "url": "/api/2014/equipment-categories/simple-melee-weapons"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) комплект дослідника підземель або (b) комплект мандрівника",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "dungeoneers-pack",
+                "name": "Dungeoneer's Pack",
+                "url": "/api/2014/equipment/dungeoneers-pack"
+              }
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "explorers-pack",
+                "name": "Explorer's Pack",
+                "url": "/api/2014/equipment/explorers-pack"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "spellcasting": {
+      "level": 2,
+      "spellcasting_ability": {
+        "index": "wis",
+        "name": "WIS",
+        "url": "/api/2014/ability-scores/wis"
+      },
+      "info": [
+        {
+          "name": "Слоти заклинань",
+          "desc": [
+            "Таблиця «Рейнджер» показує, скільки у вас слотів заклинань для накладання заклинань 1-го рівня та вище. Щоб накласти одне з цих заклинань, ви мусите витратити слот, рівень якого не нижчий за рівень заклинання. Завершивши тривалий відпочинок, ви відновлюєте всі витрачені слоти заклинань.",
+            "Наприклад, якщо ви знаєте заклинання 1-го рівня «дружба з тваринами» і маєте доступні слоти заклинань 1-го та 2-го рівнів, ви можете накласти «дружбу з тваринами», використавши будь-який із цих слотів."
+          ]
+        },
+        {
+          "name": "Відомі заклинання 1-го рівня та вище",
+          "desc": [
+            "Ви знаєте два заклинання 1-го рівня на ваш вибір зі списку заклинань рейнджера.",
+            "Стовпчик «Відомі заклинання» таблиці «Рейнджер» показує, коли ви вивчаєте нові заклинання рейнджера на ваш вибір. Кожне з цих заклинань мусить бути такого рівня, для якого у вас є слоти заклинань. Наприклад, досягнувши 5-го рівня в цьому класі, ви можете вивчити одне нове заклинання 1-го або 2-го рівня.",
+            "Крім того, коли ви здобуваєте рівень у цьому класі, ви можете обрати одне з відомих вам заклинань рейнджера й замінити його іншим заклинанням зі списку заклинань рейнджера, яке теж мусить бути такого рівня, для якого у вас є слоти заклинань."
+          ]
+        },
+        {
+          "name": "Базова характеристика заклинань",
+          "desc": [
+            "Мудрість – базова характеристика ваших заклинань рейнджера, адже ваша магія живиться вашим єднанням із природою. Ви використовуєте Мудрість щоразу, коли заклинання посилається на вашу базову характеристику заклинань. Крім того, ви використовуєте модифікатор Мудрості, коли визначаєте КС рятівного кидка проти накладеного вами заклинання рейнджера та коли робите ним кидок атаки.",
+            "КС ваших заклинань = 8 + ваш бонус майстерності + ваш модифікатор Мудрості.",
+            "Модифікатор атаки заклинанням = ваш бонус майстерності + ваш модифікатор Мудрості."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "index": "rogue",
+    "name": "Пройдисвіт",
+    "proficiency_choices": [
+      {
+        "desc": "Оберіть чотири з таких навичок: Акробатика, Атлетика, Обман, Проникливість, Залякування, Розслідування, Уважність, Виступ, Переконання, Спритність рук та Непомітність",
+        "choose": 4,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-acrobatics",
+                "name": "Skill: Acrobatics",
+                "url": "/api/2014/proficiencies/skill-acrobatics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-athletics",
+                "name": "Skill: Athletics",
+                "url": "/api/2014/proficiencies/skill-athletics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-deception",
+                "name": "Skill: Deception",
+                "url": "/api/2014/proficiencies/skill-deception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2014/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-intimidation",
+                "name": "Skill: Intimidation",
+                "url": "/api/2014/proficiencies/skill-intimidation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-investigation",
+                "name": "Skill: Investigation",
+                "url": "/api/2014/proficiencies/skill-investigation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-perception",
+                "name": "Skill: Perception",
+                "url": "/api/2014/proficiencies/skill-perception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-performance",
+                "name": "Skill: Performance",
+                "url": "/api/2014/proficiencies/skill-performance"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-persuasion",
+                "name": "Skill: Persuasion",
+                "url": "/api/2014/proficiencies/skill-persuasion"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-sleight-of-hand",
+                "name": "Skill: Sleight of Hand",
+                "url": "/api/2014/proficiencies/skill-sleight-of-hand"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-stealth",
+                "name": "Skill: Stealth",
+                "url": "/api/2014/proficiencies/skill-stealth"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(a) рапіра або (b) короткий меч",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "rapier",
+                "name": "Rapier",
+                "url": "/api/2014/equipment/rapier"
+              }
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "shortsword",
+                "name": "Shortsword",
+                "url": "/api/2014/equipment/shortsword"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) короткий лук і сагайдак із 20 стрілами або (b) короткий меч",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "shortbow",
+                    "name": "Shortbow",
+                    "url": "/api/2014/equipment/shortbow"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 20,
+                  "of": {
+                    "index": "arrow",
+                    "name": "Arrow",
+                    "url": "/api/2014/equipment/arrow"
+                  }
+                }
+              ]
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "shortsword",
+                "name": "Shortsword",
+                "url": "/api/2014/equipment/shortsword"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) комплект зламника, (b) комплект дослідника підземель або (c) комплект мандрівника",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "burglars-pack",
+                "name": "Burglar's Pack",
+                "url": "/api/2014/equipment/burglars-pack"
+              }
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "dungeoneers-pack",
+                "name": "Dungeoneer's Pack",
+                "url": "/api/2014/equipment/dungeoneers-pack"
+              }
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "explorers-pack",
+                "name": "Explorer's Pack",
+                "url": "/api/2014/equipment/explorers-pack"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "index": "sorcerer",
+    "name": "Заклинач",
+    "proficiency_choices": [
+      {
+        "desc": "Оберіть дві з таких навичок: Магія, Обман, Проникливість, Залякування, Переконання та Релігія",
+        "choose": 2,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-arcana",
+                "name": "Skill: Arcana",
+                "url": "/api/2014/proficiencies/skill-arcana"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-deception",
+                "name": "Skill: Deception",
+                "url": "/api/2014/proficiencies/skill-deception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2014/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-intimidation",
+                "name": "Skill: Intimidation",
+                "url": "/api/2014/proficiencies/skill-intimidation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-persuasion",
+                "name": "Skill: Persuasion",
+                "url": "/api/2014/proficiencies/skill-persuasion"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-religion",
+                "name": "Skill: Religion",
+                "url": "/api/2014/proficiencies/skill-religion"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(a) легкий арбалет і 20 болтів або (b) будь-яка проста зброя",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "crossbow-light",
+                    "name": "Crossbow, light",
+                    "url": "/api/2014/equipment/crossbow-light"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 20,
+                  "of": {
+                    "index": "crossbow-bolt",
+                    "name": "Crossbow bolt",
+                    "url": "/api/2014/equipment/crossbow-bolt"
+                  }
+                }
+              ]
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "будь-яка проста зброя",
+                "choose": 1,
+                "type": "equipment",
+                "from": {
+                  "option_set_type": "equipment_category",
+                  "equipment_category": {
+                    "index": "simple-weapons",
+                    "name": "Simple Weapons",
+                    "url": "/api/2014/equipment-categories/simple-weapons"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) торбинка з компонентами або (b) магічне осереддя",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "component-pouch",
+                "name": "Component pouch",
+                "url": "/api/2014/equipment/component-pouch"
+              }
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "магічне осереддя",
+                "choose": 1,
+                "type": "equipment",
+                "from": {
+                  "option_set_type": "equipment_category",
+                  "equipment_category": {
+                    "index": "arcane-foci",
+                    "name": "Arcane Foci",
+                    "url": "/api/2014/equipment-categories/arcane-foci"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) комплект дослідника підземель або (b) комплект мандрівника",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "dungeoneers-pack",
+                "name": "Dungeoneer's Pack",
+                "url": "/api/2014/equipment/dungeoneers-pack"
+              }
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "explorers-pack",
+                "name": "Explorer's Pack",
+                "url": "/api/2014/equipment/explorers-pack"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "spellcasting": {
+      "level": 1,
+      "spellcasting_ability": {
+        "index": "cha",
+        "name": "CHA",
+        "url": "/api/2014/ability-scores/cha"
+      },
+      "info": [
+        {
+          "name": "Замовляння",
+          "desc": [
+            "На 1-му рівні ви знаєте чотири замовляння на ваш вибір зі списку заклинань заклинача. На вищих рівнях ви вивчаєте додаткові замовляння заклинача на ваш вибір, як показано в стовпчику «Відомі замовляння» таблиці «Заклинач»."
+          ]
+        },
+        {
+          "name": "Слоти заклинань",
+          "desc": [
+            "Таблиця «Заклинач» показує, скільки у вас слотів заклинань для накладання заклинань 1-го рівня та вище. Щоб накласти одне з цих заклинань заклинача, ви мусите витратити слот, рівень якого не нижчий за рівень заклинання. Завершивши тривалий відпочинок, ви відновлюєте всі витрачені слоти заклинань.",
+            "Наприклад, якщо ви знаєте заклинання 1-го рівня «вогняні долоні» і маєте доступні слоти заклинань 1-го та 2-го рівнів, ви можете накласти «вогняні долоні», використавши будь-який із цих слотів."
+          ]
+        },
+        {
+          "name": "Відомі заклинання 1-го рівня та вище",
+          "desc": [
+            "Ви знаєте два заклинання 1-го рівня на ваш вибір зі списку заклинань заклинача.",
+            "Стовпчик «Відомі заклинання» таблиці «Заклинач» показує, коли ви вивчаєте нові заклинання заклинача на ваш вибір. Кожне з цих заклинань мусить бути такого рівня, для якого у вас є слоти заклинань. Наприклад, досягнувши 3-го рівня в цьому класі, ви можете вивчити одне нове заклинання 1-го або 2-го рівня.",
+            "Крім того, коли ви здобуваєте рівень у цьому класі, ви можете обрати одне з відомих вам заклинань заклинача й замінити його іншим заклинанням зі списку заклинань заклинача, яке теж мусить бути такого рівня, для якого у вас є слоти заклинань."
+          ]
+        },
+        {
+          "name": "Базова характеристика заклинань",
+          "desc": [
+            "Харизма – базова характеристика ваших заклинань заклинача, адже сила вашої магії залежить від уміння нав'язувати світові свою волю. Ви використовуєте Харизму щоразу, коли заклинання посилається на вашу базову характеристику заклинань. Крім того, ви використовуєте модифікатор Харизми, коли визначаєте КС рятівного кидка проти накладеного вами заклинання заклинача та коли робите ним кидок атаки.",
+            "КС ваших заклинань = 8 + ваш бонус майстерності + ваш модифікатор Харизми.",
+            "Модифікатор атаки заклинанням = ваш бонус майстерності + ваш модифікатор Харизми."
+          ]
+        },
+        {
+          "name": "Осереддя заклинань",
+          "desc": [
+            "Ви можете використовувати магічне осереддя як осереддя заклинань для ваших заклинань заклинача."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "index": "warlock",
+    "name": "Чаклун",
+    "proficiency_choices": [
+      {
+        "desc": "Оберіть дві з таких навичок: Магія, Обман, Історія, Залякування, Розслідування, Природа та Релігія",
+        "choose": 2,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-arcana",
+                "name": "Skill: Arcana",
+                "url": "/api/2014/proficiencies/skill-arcana"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-deception",
+                "name": "Skill: Deception",
+                "url": "/api/2014/proficiencies/skill-deception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-history",
+                "name": "Skill: History",
+                "url": "/api/2014/proficiencies/skill-history"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-intimidation",
+                "name": "Skill: Intimidation",
+                "url": "/api/2014/proficiencies/skill-intimidation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-investigation",
+                "name": "Skill: Investigation",
+                "url": "/api/2014/proficiencies/skill-investigation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-nature",
+                "name": "Skill: Nature",
+                "url": "/api/2014/proficiencies/skill-nature"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-religion",
+                "name": "Skill: Religion",
+                "url": "/api/2014/proficiencies/skill-religion"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(a) легкий арбалет і 20 болтів або (b) будь-яка проста зброя",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "crossbow-light",
+                    "name": "Crossbow, light",
+                    "url": "/api/2014/equipment/crossbow-light"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 20,
+                  "of": {
+                    "index": "crossbow-bolt",
+                    "name": "Crossbow bolt",
+                    "url": "/api/2014/equipment/crossbow-bolt"
+                  }
+                }
+              ]
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "будь-яка проста зброя",
+                "choose": 1,
+                "type": "equipment",
+                "from": {
+                  "option_set_type": "equipment_category",
+                  "equipment_category": {
+                    "index": "simple-weapons",
+                    "name": "Simple Weapons",
+                    "url": "/api/2014/equipment-categories/simple-weapons"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) торбинка з компонентами або (b) магічне осереддя",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "component-pouch",
+                "name": "Component pouch",
+                "url": "/api/2014/equipment/component-pouch"
+              }
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "магічне осереддя",
+                "choose": 1,
+                "type": "equipment",
+                "from": {
+                  "option_set_type": "equipment_category",
+                  "equipment_category": {
+                    "index": "arcane-foci",
+                    "name": "Arcane Foci",
+                    "url": "/api/2014/equipment-categories/arcane-foci"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) комплект науковця або (b) комплект дослідника підземель",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "scholars-pack",
+                "name": "Scholar's Pack",
+                "url": "/api/2014/equipment/scholars-pack"
+              }
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "dungeoneers-pack",
+                "name": "Dungeoneer's Pack",
+                "url": "/api/2014/equipment/dungeoneers-pack"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "будь-яка проста зброя",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "equipment_category",
+          "equipment_category": {
+            "index": "simple-weapons",
+            "name": "Simple Weapons",
+            "url": "/api/2014/equipment-categories/simple-weapons"
+          }
+        }
+      }
+    ],
+    "spellcasting": {
+      "level": 1,
+      "spellcasting_ability": {
+        "index": "cha",
+        "name": "CHA",
+        "url": "/api/2014/ability-scores/cha"
+      },
+      "info": [
+        {
+          "name": "Замовляння",
+          "desc": [
+            "Ви знаєте два замовляння на ваш вибір зі списку заклинань чаклуна. На вищих рівнях ви вивчаєте додаткові замовляння чаклуна на ваш вибір, як показано в стовпчику «Відомі замовляння» таблиці «Чаклун»."
+          ]
+        },
+        {
+          "name": "Слоти заклинань",
+          "desc": [
+            "Таблиця «Чаклун» показує, скільки у вас слотів заклинань. Вона також показує рівень цих слотів: усі ваші слоти заклинань одного рівня. Щоб накласти одне зі своїх заклинань чаклуна 1-го рівня або вище, ви мусите витратити слот заклинань. Завершивши короткий або тривалий відпочинок, ви відновлюєте всі витрачені слоти заклинань.",
+            "Наприклад, на 5-му рівні у вас є два слоти заклинань 3-го рівня. Щоб накласти заклинання 1-го рівня «громова хвиля», ви мусите витратити один із цих слотів, і ви накладаєте його як заклинання 3-го рівня."
+          ]
+        },
+        {
+          "name": "Відомі заклинання 1-го рівня та вище",
+          "desc": [
+            "На 1-му рівні ви знаєте два заклинання 1-го рівня на ваш вибір зі списку заклинань чаклуна.",
+            "Стовпчик «Відомі заклинання» таблиці «Чаклун» показує, коли ви вивчаєте нові заклинання чаклуна 1-го рівня та вище на ваш вибір.",
+            "Рівень обраного заклинання не може перевищувати рівня, указаного для вашого рівня в стовпчику «Рівень слотів» цієї таблиці. Наприклад, досягнувши 6-го рівня, ви вивчаєте нове заклинання чаклуна, яке може бути 1-го, 2-го або 3-го рівня.",
+            "Крім того, коли ви здобуваєте рівень у цьому класі, ви можете обрати одне з відомих вам заклинань чаклуна й замінити його іншим заклинанням зі списку заклинань чаклуна, яке теж мусить бути такого рівня, для якого у вас є слоти заклинань."
+          ]
+        },
+        {
+          "name": "Базова характеристика заклинань",
+          "desc": [
+            "Харизма – базова характеристика ваших заклинань чаклуна, тож ви використовуєте Харизму щоразу, коли заклинання посилається на вашу базову характеристику заклинань. Крім того, ви використовуєте модифікатор Харизми, коли визначаєте КС рятівного кидка проти накладеного вами заклинання чаклуна та коли робите ним кидок атаки.",
+            "КС ваших заклинань = 8 + ваш бонус майстерності + ваш модифікатор Харизми.",
+            "Модифікатор атаки заклинанням = ваш бонус майстерності + ваш модифікатор Харизми."
+          ]
+        },
+        {
+          "name": "Осереддя заклинань",
+          "desc": [
+            "Ви можете використовувати магічне осереддя як осереддя заклинань для ваших заклинань чаклуна."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "index": "wizard",
+    "name": "Чарівник",
+    "proficiency_choices": [
+      {
+        "desc": "Оберіть дві з таких навичок: Магія, Історія, Проникливість, Розслідування, Медицина та Релігія",
+        "choose": 2,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-arcana",
+                "name": "Skill: Arcana",
+                "url": "/api/2014/proficiencies/skill-arcana"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-history",
+                "name": "Skill: History",
+                "url": "/api/2014/proficiencies/skill-history"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2014/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-investigation",
+                "name": "Skill: Investigation",
+                "url": "/api/2014/proficiencies/skill-investigation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-medicine",
+                "name": "Skill: Medicine",
+                "url": "/api/2014/proficiencies/skill-medicine"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-religion",
+                "name": "Skill: Religion",
+                "url": "/api/2014/proficiencies/skill-religion"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(a) бойовий посох або (b) кинджал",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "quarterstaff",
+                "name": "Quarterstaff",
+                "url": "/api/2014/equipment/quarterstaff"
+              }
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "dagger",
+                "name": "Dagger",
+                "url": "/api/2014/equipment/dagger"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) торбинка з компонентами або (b) магічне осереддя",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "component-pouch",
+                "name": "Component pouch",
+                "url": "/api/2014/equipment/component-pouch"
+              }
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "магічне осереддя",
+                "choose": 1,
+                "type": "equipment",
+                "from": {
+                  "option_set_type": "equipment_category",
+                  "equipment_category": {
+                    "index": "arcane-foci",
+                    "name": "Arcane Foci",
+                    "url": "/api/2014/equipment-categories/arcane-foci"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "(a) комплект науковця або (b) комплект мандрівника",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "scholars-pack",
+                "name": "Scholar's Pack",
+                "url": "/api/2014/equipment/scholars-pack"
+              }
+            },
+            {
+              "option_type": "counted_reference",
+              "count": 1,
+              "of": {
+                "index": "explorers-pack",
+                "name": "Explorer's Pack",
+                "url": "/api/2014/equipment/explorers-pack"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "spellcasting": {
+      "level": 1,
+      "spellcasting_ability": {
+        "index": "int",
+        "name": "INT",
+        "url": "/api/2014/ability-scores/int"
+      },
+      "info": [
+        {
+          "name": "Замовляння",
+          "desc": [
+            "На 1-му рівні ви знаєте три замовляння на ваш вибір зі списку заклинань чарівника. На вищих рівнях ви вивчаєте додаткові замовляння чарівника на ваш вибір, як показано в стовпчику «Відомі замовляння» таблиці «Чарівник»."
+          ]
+        },
+        {
+          "name": "Книга заклинань",
+          "desc": [
+            "На 1-му рівні ви маєте книгу заклинань, у якій записано шість заклинань чарівника 1-го рівня на ваш вибір. Книга заклинань – це сховище всіх відомих вам заклинань чарівника, крім замовлянь, які закарбовані у вашій пам'яті."
+          ]
+        },
+        {
+          "name": "Підготовка та накладання заклинань",
+          "desc": [
+            "Таблиця «Чарівник» показує, скільки у вас слотів заклинань для накладання заклинань 1-го рівня та вище. Щоб накласти одне з цих заклинань, ви мусите витратити слот, рівень якого не нижчий за рівень заклинання. Завершивши тривалий відпочинок, ви відновлюєте всі витрачені слоти заклинань.",
+            "Ви готуєте перелік заклинань чарівника, які зможете накладати. Для цього оберіть зі своєї книги заклинань кількість заклинань чарівника, що дорівнює вашому модифікатору Інтелекту + ваш рівень чарівника (щонайменше одне заклинання). Ці заклинання мусять бути такого рівня, для якого у вас є слоти заклинань.",
+            "Наприклад, якщо ви чарівник 3-го рівня, у вас є чотири слоти заклинань 1-го рівня та два слоти 2-го рівня. Якщо ваш Інтелект 16, до переліку підготовлених заклинань може входити шість заклинань 1-го або 2-го рівня в будь-якому поєднанні, обраних із вашої книги заклинань. Якщо ви підготували заклинання 1-го рівня «магічний снаряд», ви можете накласти його, використавши слот 1-го або 2-го рівня. Накладання заклинання не вилучає його з переліку підготовлених.",
+            "Ви можете змінити перелік підготовлених заклинань, коли завершуєте тривалий відпочинок. Підготовка нового переліку заклинань чарівника потребує часу на вивчення книги заклинань і запам'ятовування формул та жестів, потрібних для накладання: щонайменше 1 хвилина на кожен рівень заклинання для кожного заклинання з вашого переліку."
+          ]
+        },
+        {
+          "name": "Базова характеристика заклинань",
+          "desc": [
+            "Інтелект – базова характеристика ваших заклинань чарівника, адже ви опановуєте заклинання завдяки ретельному навчанню та запам'ятовуванню. Ви використовуєте Інтелект щоразу, коли заклинання посилається на вашу базову характеристику заклинань. Крім того, ви використовуєте модифікатор Інтелекту, коли визначаєте КС рятівного кидка проти накладеного вами заклинання чарівника та коли робите ним кидок атаки.",
+            "КС ваших заклинань = 8 + ваш бонус майстерності + ваш модифікатор Інтелекту.",
+            "Модифікатор атаки заклинанням = ваш бонус майстерності + ваш модифікатор Інтелекту."
+          ]
+        },
+        {
+          "name": "Накладання ритуалів",
+          "desc": [
+            "Ви можете накласти заклинання чарівника як ритуал, якщо це заклинання має позначку «ритуал» і записане у вашій книзі заклинань. Готувати його для цього не потрібно."
+          ]
+        },
+        {
+          "name": "Осереддя заклинань",
+          "desc": [
+            "Ви можете використовувати магічне осереддя як осереддя заклинань для ваших заклинань чарівника."
+          ]
+        }
+      ]
+    }
+  }
+]
