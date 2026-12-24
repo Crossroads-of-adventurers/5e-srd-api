@@ -1,0 +1,158 @@
+[
+  {
+    "index": "weapon",
+    "name": "Зброя"
+  },
+  {
+    "index": "armor",
+    "name": "Обладунки"
+  },
+  {
+    "index": "adventuring-gear",
+    "name": "Спорядження для пригод"
+  },
+  {
+    "index": "ammunition",
+    "name": "Боєприпаси"
+  },
+  {
+    "index": "tools",
+    "name": "Інструменти"
+  },
+  {
+    "index": "mounts-and-vehicles",
+    "name": "Їздові тварини та транспорт"
+  },
+  {
+    "index": "simple-weapons",
+    "name": "Проста зброя"
+  },
+  {
+    "index": "martial-weapons",
+    "name": "Бойова зброя"
+  },
+  {
+    "index": "melee-weapons",
+    "name": "Зброя ближнього бою"
+  },
+  {
+    "index": "ranged-weapons",
+    "name": "Далекобійна зброя"
+  },
+  {
+    "index": "simple-melee-weapons",
+    "name": "Проста зброя ближнього бою"
+  },
+  {
+    "index": "simple-ranged-weapons",
+    "name": "Проста далекобійна зброя"
+  },
+  {
+    "index": "martial-melee-weapons",
+    "name": "Бойова зброя ближнього бою"
+  },
+  {
+    "index": "martial-ranged-weapons",
+    "name": "Бойова далекобійна зброя"
+  },
+  {
+    "index": "light-armor",
+    "name": "Легкі обладунки"
+  },
+  {
+    "index": "medium-armor",
+    "name": "Середні обладунки"
+  },
+  {
+    "index": "heavy-armor",
+    "name": "Важкі обладунки"
+  },
+  {
+    "index": "shields",
+    "name": "Щити"
+  },
+  {
+    "index": "standard-gear",
+    "name": "Звичайне спорядження"
+  },
+  {
+    "index": "kits",
+    "name": "Набори"
+  },
+  {
+    "index": "equipment-packs",
+    "name": "Комплекти спорядження"
+  },
+  {
+    "index": "artisans-tools",
+    "name": "Ремісничі інструменти"
+  },
+  {
+    "index": "gaming-sets",
+    "name": "Ігрові набори"
+  },
+  {
+    "index": "musical-instruments",
+    "name": "Музичні інструменти"
+  },
+  {
+    "index": "other-tools",
+    "name": "Інші інструменти"
+  },
+  {
+    "index": "mounts-and-other-animals",
+    "name": "Їздові та інші тварини"
+  },
+  {
+    "index": "tack-harness-and-drawn-vehicles",
+    "name": "Збруя, упряж і гужовий транспорт"
+  },
+  {
+    "index": "land-vehicles",
+    "name": "Наземний транспорт"
+  },
+  {
+    "index": "waterborne-vehicles",
+    "name": "Водний транспорт"
+  },
+  {
+    "index": "arcane-foci",
+    "name": "Магічні осереддя"
+  },
+  {
+    "index": "druidic-foci",
+    "name": "Друїдичні осереддя"
+  },
+  {
+    "index": "holy-symbols",
+    "name": "Священні символи"
+  },
+  {
+    "index": "wondrous-items",
+    "name": "Дивовижні предмети"
+  },
+  {
+    "index": "rod",
+    "name": "Жезл"
+  },
+  {
+    "index": "potion",
+    "name": "Зілля"
+  },
+  {
+    "index": "ring",
+    "name": "Перстень"
+  },
+  {
+    "index": "scroll",
+    "name": "Сувій"
+  },
+  {
+    "index": "staff",
+    "name": "Посох"
+  },
+  {
+    "index": "wand",
+    "name": "Чарівна паличка"
+  }
+]

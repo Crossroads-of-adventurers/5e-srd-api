@@ -1,0 +1,587 @@
+[
+  {
+    "index": "light-armor",
+    "type": "Обладунки",
+    "name": "Легкі обладунки"
+  },
+  {
+    "index": "medium-armor",
+    "type": "Обладунки",
+    "name": "Середні обладунки"
+  },
+  {
+    "index": "heavy-armor",
+    "type": "Обладунки",
+    "name": "Важкі обладунки"
+  },
+  {
+    "index": "all-armor",
+    "type": "Обладунки",
+    "name": "Усі обладунки"
+  },
+  {
+    "index": "padded-armor",
+    "type": "Обладунки",
+    "name": "Стьобаний обладунок"
+  },
+  {
+    "index": "leather-armor",
+    "type": "Обладунки",
+    "name": "Шкіряний обладунок"
+  },
+  {
+    "index": "studded-leather-armor",
+    "type": "Обладунки",
+    "name": "Клепаний шкіряний обладунок"
+  },
+  {
+    "index": "hide-armor",
+    "type": "Обладунки",
+    "name": "Обладунок зі шкур"
+  },
+  {
+    "index": "chain-shirt",
+    "type": "Обладунки",
+    "name": "Кольчужна сорочка"
+  },
+  {
+    "index": "scale-mail",
+    "type": "Обладунки",
+    "name": "Лускатий обладунок"
+  },
+  {
+    "index": "breastplate",
+    "type": "Обладунки",
+    "name": "Кіраса"
+  },
+  {
+    "index": "half-plate-armor",
+    "type": "Обладунки",
+    "name": "Напівлатний обладунок"
+  },
+  {
+    "index": "ring-mail",
+    "type": "Обладунки",
+    "name": "Кільчастий обладунок"
+  },
+  {
+    "index": "chain-mail",
+    "type": "Обладунки",
+    "name": "Кольчуга"
+  },
+  {
+    "index": "splint-armor",
+    "type": "Обладунки",
+    "name": "Пластинчастий обладунок"
+  },
+  {
+    "index": "plate-armor",
+    "type": "Обладунки",
+    "name": "Латний обладунок"
+  },
+  {
+    "index": "shields",
+    "type": "Обладунки",
+    "name": "Щити"
+  },
+  {
+    "index": "simple-weapons",
+    "type": "Зброя",
+    "name": "Проста зброя"
+  },
+  {
+    "index": "martial-weapons",
+    "type": "Зброя",
+    "name": "Бойова зброя"
+  },
+  {
+    "index": "clubs",
+    "type": "Зброя",
+    "name": "Кийки"
+  },
+  {
+    "index": "daggers",
+    "type": "Зброя",
+    "name": "Кинджали"
+  },
+  {
+    "index": "greatclubs",
+    "type": "Зброя",
+    "name": "Дубини"
+  },
+  {
+    "index": "handaxes",
+    "type": "Зброя",
+    "name": "Топірці"
+  },
+  {
+    "index": "javelins",
+    "type": "Зброя",
+    "name": "Метальні списи"
+  },
+  {
+    "index": "light-hammers",
+    "type": "Зброя",
+    "name": "Легкі молоти"
+  },
+  {
+    "index": "maces",
+    "type": "Зброя",
+    "name": "Булави"
+  },
+  {
+    "index": "quarterstaffs",
+    "type": "Зброя",
+    "name": "Бойові посохи"
+  },
+  {
+    "index": "sickles",
+    "type": "Зброя",
+    "name": "Серпи"
+  },
+  {
+    "index": "spears",
+    "type": "Зброя",
+    "name": "Списи"
+  },
+  {
+    "index": "crossbows-light",
+    "type": "Зброя",
+    "name": "Легкі арбалети"
+  },
+  {
+    "index": "darts",
+    "type": "Зброя",
+    "name": "Дротики"
+  },
+  {
+    "index": "shortbows",
+    "type": "Зброя",
+    "name": "Короткі луки"
+  },
+  {
+    "index": "slings",
+    "type": "Зброя",
+    "name": "Пращі"
+  },
+  {
+    "index": "battleaxes",
+    "type": "Зброя",
+    "name": "Бойові сокири"
+  },
+  {
+    "index": "flails",
+    "type": "Зброя",
+    "name": "Бойові ціпи"
+  },
+  {
+    "index": "glaives",
+    "type": "Зброя",
+    "name": "Глефи"
+  },
+  {
+    "index": "greataxes",
+    "type": "Зброя",
+    "name": "Дворучні сокири"
+  },
+  {
+    "index": "greatswords",
+    "type": "Зброя",
+    "name": "Дворучні мечі"
+  },
+  {
+    "index": "halberds",
+    "type": "Зброя",
+    "name": "Алебарди"
+  },
+  {
+    "index": "lances",
+    "type": "Зброя",
+    "name": "Лицарські списи"
+  },
+  {
+    "index": "longswords",
+    "type": "Зброя",
+    "name": "Довгі мечі"
+  },
+  {
+    "index": "mauls",
+    "type": "Зброя",
+    "name": "Дворучні молоти"
+  },
+  {
+    "index": "morningstars",
+    "type": "Зброя",
+    "name": "Моргенштерни"
+  },
+  {
+    "index": "pikes",
+    "type": "Зброя",
+    "name": "Піки"
+  },
+  {
+    "index": "rapiers",
+    "type": "Зброя",
+    "name": "Рапіри"
+  },
+  {
+    "index": "scimitars",
+    "type": "Зброя",
+    "name": "Шаблі"
+  },
+  {
+    "index": "shortswords",
+    "type": "Зброя",
+    "name": "Короткі мечі"
+  },
+  {
+    "index": "tridents",
+    "type": "Зброя",
+    "name": "Тризуби"
+  },
+  {
+    "index": "war-picks",
+    "type": "Зброя",
+    "name": "Клевці"
+  },
+  {
+    "index": "warhammers",
+    "type": "Зброя",
+    "name": "Бойові молоти"
+  },
+  {
+    "index": "whips",
+    "type": "Зброя",
+    "name": "Батоги"
+  },
+  {
+    "index": "blowguns",
+    "type": "Зброя",
+    "name": "Духові трубки"
+  },
+  {
+    "index": "hand-crossbows",
+    "type": "Зброя",
+    "name": "Ручні арбалети"
+  },
+  {
+    "index": "crossbows-heavy",
+    "type": "Зброя",
+    "name": "Важкі арбалети"
+  },
+  {
+    "index": "longbows",
+    "type": "Зброя",
+    "name": "Довгі луки"
+  },
+  {
+    "index": "nets",
+    "type": "Зброя",
+    "name": "Сітки"
+  },
+  {
+    "index": "alchemists-supplies",
+    "type": "Ремісничі інструменти",
+    "name": "Приладдя алхіміка"
+  },
+  {
+    "index": "brewers-supplies",
+    "type": "Ремісничі інструменти",
+    "name": "Приладдя броваря"
+  },
+  {
+    "index": "calligraphers-supplies",
+    "type": "Ремісничі інструменти",
+    "name": "Приладдя каліграфа"
+  },
+  {
+    "index": "carpenters-tools",
+    "type": "Ремісничі інструменти",
+    "name": "Інструменти тесляра"
+  },
+  {
+    "index": "cartographers-tools",
+    "type": "Ремісничі інструменти",
+    "name": "Інструменти картографа"
+  },
+  {
+    "index": "cobblers-tools",
+    "type": "Ремісничі інструменти",
+    "name": "Інструменти шевця"
+  },
+  {
+    "index": "cooks-utensils",
+    "type": "Ремісничі інструменти",
+    "name": "Начиння кухаря"
+  },
+  {
+    "index": "glassblowers-tools",
+    "type": "Ремісничі інструменти",
+    "name": "Інструменти склодува"
+  },
+  {
+    "index": "jewelers-tools",
+    "type": "Ремісничі інструменти",
+    "name": "Інструменти ювеліра"
+  },
+  {
+    "index": "leatherworkers-tools",
+    "type": "Ремісничі інструменти",
+    "name": "Інструменти лимаря"
+  },
+  {
+    "index": "masons-tools",
+    "type": "Ремісничі інструменти",
+    "name": "Інструменти муляра"
+  },
+  {
+    "index": "painters-supplies",
+    "type": "Ремісничі інструменти",
+    "name": "Приладдя художника"
+  },
+  {
+    "index": "potters-tools",
+    "type": "Ремісничі інструменти",
+    "name": "Інструменти гончаря"
+  },
+  {
+    "index": "smiths-tools",
+    "type": "Ремісничі інструменти",
+    "name": "Інструменти коваля"
+  },
+  {
+    "index": "tinkers-tools",
+    "type": "Ремісничі інструменти",
+    "name": "Інструменти механіка"
+  },
+  {
+    "index": "weavers-tools",
+    "type": "Ремісничі інструменти",
+    "name": "Інструменти ткача"
+  },
+  {
+    "index": "woodcarvers-tools",
+    "type": "Ремісничі інструменти",
+    "name": "Інструменти різьбяра"
+  },
+  {
+    "index": "disguise-kit",
+    "type": "Ремісничі інструменти",
+    "name": "Набір для маскування"
+  },
+  {
+    "index": "forgery-kit",
+    "type": "Ремісничі інструменти",
+    "name": "Набір для підробок"
+  },
+  {
+    "index": "dice-set",
+    "type": "Ігрові набори",
+    "name": "Набір гральних кісток"
+  },
+  {
+    "index": "playing-card-set",
+    "type": "Ігрові набори",
+    "name": "Колода гральних карт"
+  },
+  {
+    "index": "bagpipes",
+    "type": "Музичні інструменти",
+    "name": "Волинка"
+  },
+  {
+    "index": "drum",
+    "type": "Музичні інструменти",
+    "name": "Барабан"
+  },
+  {
+    "index": "dulcimer",
+    "type": "Музичні інструменти",
+    "name": "Цимбали"
+  },
+  {
+    "index": "flute",
+    "type": "Музичні інструменти",
+    "name": "Флейта"
+  },
+  {
+    "index": "lute",
+    "type": "Музичні інструменти",
+    "name": "Лютня"
+  },
+  {
+    "index": "lyre",
+    "type": "Музичні інструменти",
+    "name": "Ліра"
+  },
+  {
+    "index": "horn",
+    "type": "Музичні інструменти",
+    "name": "Ріг"
+  },
+  {
+    "index": "pan-flute",
+    "type": "Музичні інструменти",
+    "name": "Флейта Пана"
+  },
+  {
+    "index": "shawm",
+    "type": "Музичні інструменти",
+    "name": "Шалмей"
+  },
+  {
+    "index": "viol",
+    "type": "Музичні інструменти",
+    "name": "Віола"
+  },
+  {
+    "index": "herbalism-kit",
+    "type": "Інше",
+    "name": "Набір травника"
+  },
+  {
+    "index": "navigators-tools",
+    "type": "Інше",
+    "name": "Інструменти навігатора"
+  },
+  {
+    "index": "poisoners-kit",
+    "type": "Інше",
+    "name": "Набір отруйника"
+  },
+  {
+    "index": "thieves-tools",
+    "type": "Інше",
+    "name": "Злодійські інструменти"
+  },
+  {
+    "index": "land-vehicles",
+    "type": "Транспорт",
+    "name": "Наземний транспорт"
+  },
+  {
+    "index": "water-vehicles",
+    "type": "Транспорт",
+    "name": "Водний транспорт"
+  },
+  {
+    "index": "saving-throw-str",
+    "type": "Рятівні кидки",
+    "name": "Рятівний кидок: СИЛ"
+  },
+  {
+    "index": "saving-throw-dex",
+    "type": "Рятівні кидки",
+    "name": "Рятівний кидок: СПР"
+  },
+  {
+    "index": "saving-throw-con",
+    "type": "Рятівні кидки",
+    "name": "Рятівний кидок: СТА"
+  },
+  {
+    "index": "saving-throw-int",
+    "type": "Рятівні кидки",
+    "name": "Рятівний кидок: ІНТ"
+  },
+  {
+    "index": "saving-throw-wis",
+    "type": "Рятівні кидки",
+    "name": "Рятівний кидок: МДР"
+  },
+  {
+    "index": "saving-throw-cha",
+    "type": "Рятівні кидки",
+    "name": "Рятівний кидок: ХАР"
+  },
+  {
+    "index": "skill-acrobatics",
+    "type": "Навички",
+    "name": "Навичка: Акробатика"
+  },
+  {
+    "index": "skill-animal-handling",
+    "type": "Навички",
+    "name": "Навичка: Поводження з тваринами"
+  },
+  {
+    "index": "skill-arcana",
+    "type": "Навички",
+    "name": "Навичка: Магія"
+  },
+  {
+    "index": "skill-athletics",
+    "type": "Навички",
+    "name": "Навичка: Атлетика"
+  },
+  {
+    "index": "skill-deception",
+    "type": "Навички",
+    "name": "Навичка: Обман"
+  },
+  {
+    "index": "skill-history",
+    "type": "Навички",
+    "name": "Навичка: Історія"
+  },
+  {
+    "index": "skill-insight",
+    "type": "Навички",
+    "name": "Навичка: Проникливість"
+  },
+  {
+    "index": "skill-intimidation",
+    "type": "Навички",
+    "name": "Навичка: Залякування"
+  },
+  {
+    "index": "skill-investigation",
+    "type": "Навички",
+    "name": "Навичка: Розслідування"
+  },
+  {
+    "index": "skill-medicine",
+    "type": "Навички",
+    "name": "Навичка: Медицина"
+  },
+  {
+    "index": "skill-nature",
+    "type": "Навички",
+    "name": "Навичка: Природа"
+  },
+  {
+    "index": "skill-perception",
+    "type": "Навички",
+    "name": "Навичка: Уважність"
+  },
+  {
+    "index": "skill-performance",
+    "type": "Навички",
+    "name": "Навичка: Виступ"
+  },
+  {
+    "index": "skill-persuasion",
+    "type": "Навички",
+    "name": "Навичка: Переконання"
+  },
+  {
+    "index": "skill-religion",
+    "type": "Навички",
+    "name": "Навичка: Релігія"
+  },
+  {
+    "index": "skill-sleight-of-hand",
+    "type": "Навички",
+    "name": "Навичка: Спритність рук"
+  },
+  {
+    "index": "skill-stealth",
+    "type": "Навички",
+    "name": "Навичка: Непомітність"
+  },
+  {
+    "index": "skill-survival",
+    "type": "Навички",
+    "name": "Навичка: Виживання"
+  }
+]
