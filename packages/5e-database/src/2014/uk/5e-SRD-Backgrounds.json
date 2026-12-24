@@ -1,0 +1,285 @@
+[
+  {
+    "index": "acolyte",
+    "name": "Послушник",
+    "feature": {
+      "name": "Прихисток вірян",
+      "desc": [
+        "Як послушник ви маєте повагу тих, хто поділяє вашу віру, і можете проводити релігійні обряди свого божества. Ви та ваші супутники в пригодах можете розраховувати на безплатне зцілення та догляд у храмі, святилищі чи іншому осередку вашої віри, але мусите самі надати всі матеріальні компоненти, потрібні для заклинань. Ваші одновірці утримуватимуть вас (але тільки вас) на скромному рівні життя.",
+        "Ви також можете мати зв'язки з певним храмом, присвяченим обраному вами божеству чи пантеону, і житло при ньому. Це може бути храм, де ви колись служили, якщо ви зберегли з ним добрі стосунки, або храм, у якому ви знайшли новий дім. Перебуваючи поблизу свого храму, ви можете звертатися по допомогу до його священників, якщо ця допомога не наражає їх на небезпеку, а ви й далі маєте добру славу у своєму храмі."
+      ]
+    },
+    "personality_traits": {
+      "choose": 2,
+      "type": "personality_traits",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "string",
+            "string": "Я обожнюю одного героя своєї віри й постійно згадую його вчинки та приклад."
+          },
+          {
+            "option_type": "string",
+            "string": "Я вмію знайти спільне навіть між найлютішими ворогами: співчуваю їм і завжди веду справу до миру."
+          },
+          {
+            "option_type": "string",
+            "string": "У кожній події та кожному вчинку я бачу знамення. Боги намагаються говорити з нами, треба лише слухати."
+          },
+          {
+            "option_type": "string",
+            "string": "Ніщо не здатне похитнути мій оптимізм."
+          },
+          {
+            "option_type": "string",
+            "string": "Я цитую (або перекручую) священні тексти та прислів'я мало не з кожного приводу."
+          },
+          {
+            "option_type": "string",
+            "string": "Я терпимо (або нетерпимо) ставлюся до інших вір і поважаю (або засуджую) поклоніння іншим богам."
+          },
+          {
+            "option_type": "string",
+            "string": "Вишукані страви, напої та добірне товариство храмової верхівки привчили мене до розкошів. Суворий побут мене дратує."
+          },
+          {
+            "option_type": "string",
+            "string": "Моє життя так довго минало у храмі, що я майже не маю досвіду спілкування з людьми із зовнішнього світу."
+          }
+        ]
+      }
+    },
+    "ideals": {
+      "choose": 1,
+      "type": "ideals",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "ideal",
+            "desc": "Традиція. Давні традиції поклоніння та жертвопринесення треба берегти й підтримувати.",
+            "alignments": [
+              {
+                "index": "lawful-good",
+                "name": "Lawful Good",
+                "url": "/api/2014/alignments/lawful-good"
+              },
+              {
+                "index": "lawful-neutral",
+                "name": "Lawful Neutral",
+                "url": "/api/2014/alignments/lawful-neutral"
+              },
+              {
+                "index": "lawful-evil",
+                "name": "Lawful Evil",
+                "url": "/api/2014/alignments/lawful-evil"
+              }
+            ]
+          },
+          {
+            "option_type": "ideal",
+            "desc": "Милосердя. Я завжди намагаюся допомагати нужденним, хоч би чого це мені коштувало.",
+            "alignments": [
+              {
+                "index": "lawful-good",
+                "name": "Lawful Good",
+                "url": "/api/2014/alignments/lawful-good"
+              },
+              {
+                "index": "neutral-good",
+                "name": "Neutral Good",
+                "url": "/api/2014/alignments/neutral-good"
+              },
+              {
+                "index": "chaotic-good",
+                "name": "Chaotic Good",
+                "url": "/api/2014/alignments/chaotic-good"
+              }
+            ]
+          },
+          {
+            "option_type": "ideal",
+            "desc": "Зміни. Ми мусимо допомагати втілювати зміни, які боги невпинно творять у світі.",
+            "alignments": [
+              {
+                "index": "chaotic-good",
+                "name": "Chaotic Good",
+                "url": "/api/2014/alignments/chaotic-good"
+              },
+              {
+                "index": "chaotic-neutral",
+                "name": "Chaotic Neutral",
+                "url": "/api/2014/alignments/chaotic-neutral"
+              },
+              {
+                "index": "chaotic-evil",
+                "name": "Chaotic Evil",
+                "url": "/api/2014/alignments/chaotic-evil"
+              }
+            ]
+          },
+          {
+            "option_type": "ideal",
+            "desc": "Влада. Я сподіваюся одного дня піднятися на самий верх релігійної ієрархії своєї віри.",
+            "alignments": [
+              {
+                "index": "lawful-good",
+                "name": "Lawful Good",
+                "url": "/api/2014/alignments/lawful-good"
+              },
+              {
+                "index": "lawful-neutral",
+                "name": "Lawful Neutral",
+                "url": "/api/2014/alignments/lawful-neutral"
+              },
+              {
+                "index": "lawful-evil",
+                "name": "Lawful Evil",
+                "url": "/api/2014/alignments/lawful-evil"
+              }
+            ]
+          },
+          {
+            "option_type": "ideal",
+            "desc": "Віра. Я довіряю своєму божеству: воно скеровуватиме мої вчинки. Я вірю, що коли наполегливо працювати, усе складеться добре.",
+            "alignments": [
+              {
+                "index": "lawful-good",
+                "name": "Lawful Good",
+                "url": "/api/2014/alignments/lawful-good"
+              },
+              {
+                "index": "lawful-neutral",
+                "name": "Lawful Neutral",
+                "url": "/api/2014/alignments/lawful-neutral"
+              },
+              {
+                "index": "lawful-evil",
+                "name": "Lawful Evil",
+                "url": "/api/2014/alignments/lawful-evil"
+              }
+            ]
+          },
+          {
+            "option_type": "ideal",
+            "desc": "Прагнення. Я хочу заслужити ласку свого божества, звіряючи свої вчинки з його вченням.",
+            "alignments": [
+              {
+                "index": "lawful-good",
+                "name": "Lawful Good",
+                "url": "/api/2014/alignments/lawful-good"
+              },
+              {
+                "index": "neutral-good",
+                "name": "Neutral Good",
+                "url": "/api/2014/alignments/neutral-good"
+              },
+              {
+                "index": "chaotic-good",
+                "name": "Chaotic Good",
+                "url": "/api/2014/alignments/chaotic-good"
+              },
+              {
+                "index": "lawful-neutral",
+                "name": "Lawful Neutral",
+                "url": "/api/2014/alignments/lawful-neutral"
+              },
+              {
+                "index": "neutral",
+                "name": "Neutral",
+                "url": "/api/2014/alignments/neutral"
+              },
+              {
+                "index": "chaotic-neutral",
+                "name": "Chaotic Neutral",
+                "url": "/api/2014/alignments/chaotic-neutral"
+              },
+              {
+                "index": "lawful-evil",
+                "name": "Lawful Evil",
+                "url": "/api/2014/alignments/lawful-evil"
+              },
+              {
+                "index": "neutral-evil",
+                "name": "Neutral Evil",
+                "url": "/api/2014/alignments/neutral-evil"
+              },
+              {
+                "index": "chaotic-evil",
+                "name": "Chaotic Evil",
+                "url": "/api/2014/alignments/chaotic-evil"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "bonds": {
+      "choose": 1,
+      "type": "bonds",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "string",
+            "string": "Я віддам життя, аби повернути давню реліквію моєї віри, втрачену багато років тому."
+          },
+          {
+            "option_type": "string",
+            "string": "Колись я помщуся продажній храмовій верхівці за тавро єретика."
+          },
+          {
+            "option_type": "string",
+            "string": "Я завдячую життям священнику, який прихистив мене, коли померли мої батьки."
+          },
+          {
+            "option_type": "string",
+            "string": "Усе, що я роблю, – заради простих людей."
+          },
+          {
+            "option_type": "string",
+            "string": "Я піду на все, щоб захистити храм, де минула моя служба."
+          },
+          {
+            "option_type": "string",
+            "string": "Я прагну зберегти священний текст, який мої вороги вважають єретичним і хочуть знищити."
+          }
+        ]
+      }
+    },
+    "flaws": {
+      "choose": 1,
+      "type": "flaws",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "string",
+            "string": "Я суворо суджу інших, а себе – ще суворіше."
+          },
+          {
+            "option_type": "string",
+            "string": "Я надто довіряю тим, хто має владу в ієрархії мого храму."
+          },
+          {
+            "option_type": "string",
+            "string": "Через свою побожність я часом сліпо довіряю тим, хто заявляє про віру в мого бога."
+          },
+          {
+            "option_type": "string",
+            "string": "Моєму мисленню бракує гнучкості."
+          },
+          {
+            "option_type": "string",
+            "string": "Я з підозрою ставлюся до незнайомців і чекаю від них найгіршого."
+          },
+          {
+            "option_type": "string",
+            "string": "Щойно я обираю мету, вона стає моєю одержимістю на шкоду всьому іншому в житті."
+          }
+        ]
+      }
+    }
+  }
+]
